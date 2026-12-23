@@ -1,0 +1,14 @@
+.build_venv/
+.build_tmp/
+build/
+dist/
+*.spec
+logs/
+Logs/
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.pid
+*.exe
+*.zip

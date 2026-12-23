@@ -1,0 +1,2479 @@
+[Indicators]
+src "Altitude, m"
+dst "Висота, м"
+
+src "Altitude, ft"
+dst "Висота, фт"
+
+src "Radar altitude, m"
+dst "Радіовисота, м"
+
+src "Radar altitude, ft"
+dst "Радіовисота, фт"
+
+src "Compass"
+dst "Компас"
+
+src "IAS, km/h"
+dst "Приладова швидкість (IAS), км/год"
+
+src "IAS, mph"
+dst "Приладова швидкість (IAS), миль/год"
+
+src "IAS, knots"
+dst "Приладова швидкість (IAS), вуз"
+
+src "TAS, km/h"
+dst "Істинна швидкість (TAS), км/год"
+
+src "TAS, mph"
+dst "Істинна швидкість (TAS), миль/год"
+
+src "TAS, knots"
+dst "Істинна швидкість (TAS), вуз"
+
+src "Horizontal speed, km/h"
+dst "Горизонтальна швидкість, км/год"
+
+src "Horizontal speed, mph"
+dst "Горизонтальна швидкість, миль/год"
+
+src "Horizontal speed, knots"
+dst "Горизонтальна швидкість, вуз"
+
+src "Glide range, m"
+dst "Дальність планування, м"
+
+src "Glide range, ft"
+dst "Дальність планування, фт"
+
+src "Mach number"
+dst "Число Маха"
+
+src "AoA, deg"
+dst "Кут атаки, град"
+
+src "AoS, deg"
+dst "Кут ковзання, град"
+
+src "Roll angle, deg"
+dst "Кут крену, град"
+
+src "Pitch angle, deg"
+dst "Кут тангажа, град"
+
+src "Acceleration, m/s²"
+dst "Прискорення, м/с²"
+
+src "Acceleration, ft/s²"
+dst "Прискорення, фт/с²"
+
+src "Climb, m/s"
+dst "Швидкопідйомність, м/с"
+
+src "Climb, ft/min"
+dst "Швидкопідйомність, фт/хв"
+
+src "Roll rate, deg/s"
+dst "Швидкість крену, град/с"
+
+src "Roll, s"
+dst "Час крену, с"
+
+src "Turn rate, rad/s"
+dst "Кутова швидкість віражу, рад/с"
+
+src "Turn rate, deg/s"
+dst "Кутова швидкість віражу, град/с"
+
+src "Turn, s"
+dst "Час віражу, с"
+
+src "Turn radius, m"
+dst "Радіус віражу, м"
+
+src "Turn radius, ft"
+dst "Радіус віражу, фт"
+
+src "Load factor, g"
+dst "Перевантаження, g"
+
+src "Specific energy, J/kg"
+dst "Питома енергія, Дж/кг"
+
+src "Specific excess power, m/s"
+dst "Питома надлишкова потужність, м/с"
+
+src "Specific excess power, ft/min"
+dst "Питома надлишкова потужність, фт/хв"
+
+src "Excess power, W"
+dst "Надлишкова потужність, Вт"
+
+src "Drag, kgf"
+dst "Лобовий опір, кгс"
+
+src "Drag, lbf"
+dst "Лобовий опір, фнтс"
+
+src "Total mass, kg"
+dst "Загальна маса, кг"
+
+src "Total mass, lb"
+dst "Загальна маса, фнт"
+
+src "No fuel mass, kg"
+dst "Маса без палива, кг"
+
+src "No fuel mass, lb"
+dst "Маса без палива, фнт"
+
+src "Thrust to Weight"
+dst "Тягооснащеність"
+
+src "Critical G, %"
+dst "Критичне перевантаження, %"
+
+src "Critical Air Speed, %"
+dst "Критична швидкість, %"
+
+src "Critical Gear Speed, %"
+dst "Критична швидкість шасі, %"
+
+src "Critical Flaps Speed, %"
+dst "Критична швидкість закрилків, %"
+
+src "Critical AoA, %"
+dst "Критичний кут атаки, %"
+
+src "Throttle, %"
+dst "Газ, %"
+
+src "Flaps, %"
+dst "Закрилки, %"
+
+src "Gear, %"
+dst "Шасі, %"
+
+src "Wing sweep, %"
+dst "Стрілоподібність крила, %"
+
+src "Wing sweep lever, %"
+dst "Важіль стрілоподібності, %"
+
+src "Nozzle angle, deg"
+dst "Кут сопла, град"
+
+src "Mixture, %"
+dst "Суміш, %"
+
+src "Radiator, %"
+dst "Радіатор, %"
+
+src "Oil radiator, %"
+dst "Маслорадіатор, %"
+
+src "Airbrake, %"
+dst "Повітряне гальмо, %"
+
+src "Aileron, %"
+dst "Елерони, %"
+
+src "Elevator, %"
+dst "Руль висоти, %"
+
+src "Rudder, %"
+dst "Руль напрямку, %"
+
+src "Propeller efficiency, %"
+dst "ККД гвинта, %"
+
+src "Propeller pitch, %"
+dst "Крок гвинта, %"
+
+src "Propeller pitch, deg"
+dst "Крок гвинта, град"
+
+src "Engine temperature, °C"
+dst "Температура двигуна, °C"
+
+src "Engine temperature, °C/s"
+dst "Температура двигуна, °C/с"
+
+src "Engine temperature, °F"
+dst "Температура двигуна, °F"
+
+src "Oil temperature, °C"
+dst "Температура масла, °C"
+
+src "Oil temperature, °C/s"
+dst "Температура масла, °C/с"
+
+src "Oil temperature, °F"
+dst "Температура масла, °F"
+
+src "Water temperature, °C"
+dst "Температура води, °C"
+
+src "Water temperature, °C/s"
+dst "Температура води, °C/с"
+
+src "Water temperature, °F"
+dst "Температура води, °F"
+
+src "Manifold pressure, atm"
+dst "Тиск наддуву, атм"
+
+src "Supercharger gear"
+dst "Ступінь нагнітача"
+
+src "RPM"
+dst "Оберти (RPM)"
+
+src "Critical RPM, %"
+dst "Критичні оберти, %"
+
+src "Power, hp"
+dst "Потужність, к.с."
+
+src "Thrust, kgf"
+dst "Тяга, кгс"
+
+src "Thrust, lbf"
+dst "Тяга, фнтс"
+
+src "Fuel, %"
+dst "Паливо, %"
+
+src "Fuel, min:sec"
+dst "Паливо, хв:сек"
+
+src "Mass of Fuel, kg"
+dst "Маса палива, кг"
+
+src "Mass of Fuel, lb"
+dst "Маса палива, фнт"
+
+src "Fuel consumption, kg/min"
+dst "Витрата палива, кг/хв"
+
+src "Fuel consumption, lb/min"
+dst "Витрата палива, фнт/хв"
+
+src "BSFC"
+dst "BSFC (питома витрата)"
+
+src "TSFC"
+dst "TSFC (питома витрата)"
+
+src "Booster remain, %"
+dst "Залишок прискорювача, %"
+
+src "Booster remain, kg"
+dst "Залишок прискорювача, кг"
+
+src "Booster remain, lb"
+dst "Залишок прискорювача, фнт"
+
+src "WEP time, min:sec"
+dst "Час на форсажі (WEP), хв:сек"
+
+src "WEP remain, min:sec"
+dst "Залишок форсажу (WEP), хв:сек"
+
+
+[OSD Indicators]
+src "Altitude, m"
+dst "ВИС"
+
+src "Altitude, ft"
+dst "ВИС"
+
+src "Radar altitude, m"
+dst "РВИС"
+
+src "Radar altitude, ft"
+dst "РВИС"
+
+src "Compass"
+dst "КУРС"
+
+src "IAS, km/h"
+dst "IAS"
+
+src "IAS, mph"
+dst "IAS"
+
+src "IAS, knots"
+dst "IAS"
+
+src "TAS, km/h"
+dst "TAS"
+
+src "TAS, mph"
+dst "TAS"
+
+src "TAS, knots"
+dst "TAS"
+
+src "Horizontal speed, km/h"
+dst "ГШВ"
+
+src "Horizontal speed, mph"
+dst "ГШВ"
+
+src "Horizontal speed, knots"
+dst "ГШВ"
+
+src "Glide range, m"
+dst "ПЛАН"
+
+src "Glide range, ft"
+dst "ПЛАН"
+
+src "Mach number"
+dst "МАХ"
+
+src "AoA, deg"
+dst "УА"
+
+src "AoS, deg"
+dst "УКОВ"
+
+src "Roll angle, deg"
+dst "КРЕН"
+
+src "Pitch angle, deg"
+dst "ТАНГ"
+
+src "Acceleration, m/s²"
+dst "ПРИСК"
+
+src "Acceleration, ft/s²"
+dst "ПРИСК"
+
+src "Climb, m/s"
+dst "КЛІМБ"
+
+src "Climb, ft/min"
+dst "КЛІМБ"
+
+src "Roll rate, deg/s"
+dst "ШКРЕН"
+
+src "Roll, s"
+dst "КРЕН"
+
+src "Turn rate, rad/s"
+dst "ВІРАЖ"
+
+src "Turn rate, deg/s"
+dst "ВІРАЖ"
+
+src "Turn, s"
+dst "ВІРАЖ"
+
+src "Turn radius, m"
+dst "РАДІУС"
+
+src "Turn radius, ft"
+dst "РАДІУС"
+
+src "Load factor, g"
+dst "ПЕР"
+
+src "Specific energy, J/kg"
+dst "ПИТЕН"
+
+src "Specific excess power, m/s"
+dst "SEP"
+
+src "Specific excess power, ft/min"
+dst "SEP"
+
+src "Excess power, W"
+dst "НАДП"
+
+src "Drag, kgf"
+dst "ОПІР"
+
+src "Drag, lbf"
+dst "ОПІР"
+
+src "Total mass, kg"
+dst "МАСА"
+
+src "Total mass, lb"
+dst "МАСА"
+
+src "No fuel mass, kg"
+dst "СУХА"
+
+src "No fuel mass, lb"
+dst "СУХА"
+
+src "Thrust to Weight"
+dst "ТЯГ/ВАГ"
+
+src "Critical G, %"
+dst "КПЕР"
+
+src "Critical Air Speed, %"
+dst "КШВ"
+
+src "Critical Gear Speed, %"
+dst "КШАС"
+
+src "Critical Flaps Speed, %"
+dst "КЗКР"
+
+src "Critical AoA, %"
+dst "КУА"
+
+src "Throttle, %"
+dst "ГАЗ"
+
+src "Flaps, %"
+dst "ЗАКР"
+
+src "Gear, %"
+dst "ШАСІ"
+
+src "Wing sweep, %"
+dst "СТРІЛ"
+
+src "Wing sweep lever, %"
+dst "СТРІЛ"
+
+src "Nozzle angle, deg"
+dst "СОПЛО"
+
+src "Mixture, %"
+dst "СУМІШ"
+
+src "Radiator, %"
+dst "РАДІАТ"
+
+src "Oil radiator, %"
+dst "МАСЛРАД"
+
+src "Airbrake, %"
+dst "ГАЛЬМО"
+
+src "Aileron, %"
+dst "ЕЛЕР"
+
+src "Elevator, %"
+dst "РВ"
+
+src "Rudder, %"
+dst "РН"
+
+src "Propeller efficiency, %"
+dst "ККДГВ"
+
+src "Propeller pitch, %"
+dst "КРОК"
+
+src "Propeller pitch, deg"
+dst "КРОК"
+
+src "Engine temperature, °C"
+dst "ДВИГ"
+
+src "Engine temperature, °C/s"
+dst "ДВИГ"
+
+src "Engine temperature, °F"
+dst "ДВИГ"
+
+src "Oil temperature, °C"
+dst "МАСЛО"
+
+src "Oil temperature, °C/s"
+dst "МАСЛО"
+
+src "Oil temperature, °F"
+dst "МАСЛО"
+
+src "Water temperature, °C"
+dst "ВОДА"
+
+src "Water temperature, °C/s"
+dst "ВОДА"
+
+src "Water temperature, °F"
+dst "ВОДА"
+
+src "Manifold pressure, atm"
+dst "НАДД"
+
+src "Supercharger gear"
+dst "НАГН"
+
+src "RPM"
+dst "ОБ/ХВ"
+
+src "Critical RPM, %"
+dst "КОБ"
+
+src "Power, hp"
+dst "ПОТ"
+
+src "Thrust, kgf"
+dst "ТЯГА"
+
+src "Thrust, lbf"
+dst "ТЯГА"
+
+src "Fuel, %"
+dst "ПАЛ"
+
+src "Fuel, min:sec"
+dst "ПАЛ"
+
+src "Mass of Fuel, kg"
+dst "ПАЛ"
+
+src "Mass of Fuel, lb"
+dst "ПАЛ"
+
+src "Fuel consumption, kg/min"
+dst "ВИТР"
+
+src "Fuel consumption, lb/min"
+dst "ВИТР"
+
+src "BSFC"
+dst "BSFC"
+
+src "TSFC"
+dst "TSFC"
+
+src "Booster remain, %"
+dst "ПРИСК"
+
+src "Booster remain, kg"
+dst "ПРИСК"
+
+src "Booster remain, lb"
+dst "ПРИСК"
+
+src "WEP time, min:sec"
+dst "WEP"
+
+src "WEP remain, min:sec"
+dst "WEP"
+
+
+[OSD Units]
+src "m"
+dst "м"
+
+src "m/s"
+dst "м/с"
+
+src "m/s^2"
+dst "м/с^2"
+
+src "ft"
+dst "фт"
+
+src "ft/s"
+dst "фт/с"
+
+src "ft/s^2"
+dst "фт/с^2"
+
+src "ft/min"
+dst "фт/хв"
+
+src "deg"
+dst "°"
+
+src "deg/s"
+dst "°/с"
+
+src "rad/s"
+dst "рад/с"
+
+src "g"
+dst "g"
+
+src "km/h"
+dst "км/год"
+
+src "mph"
+dst "миль/год"
+
+src "kt"
+dst "вуз"
+
+src "s"
+dst "с"
+
+src "ms"
+dst "мс"
+
+src "%"
+dst "%"
+
+src "atm"
+dst "атм"
+
+src "hp"
+dst "к.с."
+
+src "kg"
+dst "кг"
+
+src "kgf"
+dst "кгс"
+
+src "kg/min"
+dst "кг/хв"
+
+src "kg/kgh"
+dst "кг/кгс·год"
+
+src "lb"
+dst "фнт"
+
+src "lbf"
+dst "фнтс"
+
+src "lb/min"
+dst "фнт/хв"
+
+src "lb/lbh"
+dst "фнт/фнтс·год"
+
+src "°C"
+dst "°C"
+
+src "°C/s"
+dst "°C/с"
+
+src "°F"
+dst "°F"
+
+src "J/kg"
+dst "Дж/кг"
+
+src "W"
+dst "Вт"
+
+
+[OSD Font Style]
+src "Regular"
+dst "Звичайний"
+
+src "Bold"
+dst "Напівжирний"
+
+src "Light"
+dst "Тонкий"
+
+
+[Window mode]
+src "Borderless"
+dst "Без рамки"
+
+src "Windowed"
+dst "Віконний"
+
+
+[Tray Icon]
+src "Show"
+dst "Показати"
+
+src "Close"
+dst "Закрити"
+
+
+[Main Window]
+src "Add"
+dst "Додати"
+
+src "Delete"
+dst "Видалити"
+
+src "Up"
+dst "Вгору"
+
+src "Down"
+dst "Вниз"
+
+src "Indicator"
+dst "Індикатор"
+
+src "Value"
+dst "Значення"
+
+src "Settings"
+dst "Налаштування"
+
+src "Game chat"
+dst "Ігровий чат"
+
+src "Battle log"
+dst "Журнал бою"
+
+src "Mission"
+dst "Місія"
+
+src "Vehicle Information"
+dst "Інформація про техніку"
+
+src "Plot"
+dst "Графік"
+
+src "VR Settings"
+dst "Налаштування VR"
+
+src "Create shortcut"
+dst "Створити ярлик"
+
+src "Save"
+dst "Зберегти"
+
+src "Reset"
+dst "Скинути"
+
+src "N/A"
+dst "Н/Д"
+
+src "State"
+dst "Стан"
+
+src "In battle"
+dst "У бою"
+
+src "In hangar"
+dst "В ангарі"
+
+src "About"
+dst "Про програму"
+
+src "Values"
+dst "Значення"
+
+src "Show All"
+dst "Показати все"
+
+src "Hide All"
+dst "Сховати все"
+
+src "Update"
+dst "Оновити"
+
+src "Welcome to WTRTI"
+dst "Ласкаво просимо до WTRTI"
+
+src "Open"
+dst "Відкрити"
+
+src "Save"
+dst "Зберегти"
+
+src "Copy"
+dst "Копіювати"
+
+src "Yes"
+dst "Так"
+
+src "No"
+dst "Ні"
+
+src "OK"
+dst "OK"
+
+src "Close"
+dst "Закрити"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Main Window Hints]
+src "Adds indicator to the list."
+dst "Додає індикатор до списку."
+
+src "Deletes selected indicator from the list."
+dst "Видаляє вибраний індикатор зі списку."
+
+src "Moves selected indicator up in the list."
+dst "Переміщує вибраний індикатор вгору."
+
+src "Moves selected indicator down in the list."
+dst "Переміщує вибраний індикатор униз."
+
+src "<Double-click> - opens Group/Indicator settings.\nHint: the indicators can be dragged and dropped."
+dst "<Подвійний клік> — відкриває налаштування групи/індикатора.\nПідказка: індикатори можна перетягувати мишею."
+
+src "Closes software."
+dst "Закриває програму."
+
+src "Minimizes software."
+dst "Згортає програму."
+
+src "Displays advanced properties."
+dst "Відкриває розширені налаштування."
+
+src "Displays game chat."
+dst "Відкриває вікно ігрового чату."
+
+src "Displays battle log."
+dst "Відкриває журнал бою."
+
+src "Displays additional vehicle information."
+dst "Відкриває додаткову інформацію про техніку."
+
+src "Displays Plot."
+dst "Відкриває вікно графіків."
+
+src "Displays advanced VR Settings"
+dst "Відкриває налаштування VR."
+
+src "Choose game path and a shortcut will be created."
+dst "Виберіть шлях до гри, щоб створити ярлик."
+
+src "Shortcut successfully created!"
+dst "Ярлик успішно створено!"
+
+src "Couldn't find the game launcher!"
+dst "Не вдалося знайти лаунчер гри!"
+
+src "Starts saving process.\n- <LMB> - opens 'Save as' window.\n- ALT-<LMB> - fast save."
+dst "Збереження профілю.\n- <ЛКМ> — відкрити вікно «Зберегти як».\n- ALT+<ЛКМ> — швидке збереження."
+
+src "The current profile has been changed. Do you want save it?"
+dst "Поточний профіль змінено. Зберегти зміни?"
+
+src "Resets to default settings."
+dst "Скидає налаштування до стандартних."
+
+src "All current settings will be deleted. Are you sure?"
+dst "Усі поточні налаштування буде видалено. Ви впевнені?"
+
+src "The selected Indicator will be deleted. Are you sure?"
+dst "Вибраний індикатор буде видалено. Ви впевнені?"
+
+src "Update successful!\nWTRTI will now restart."
+dst "Оновлення успішне!\nWTRTI зараз перезапуститься."
+
+src "Downloading"
+dst "Завантаження"
+
+src "Checking"
+dst "Перевірка"
+
+src "A new version of WTRTI is available!"
+dst "Доступна нова версія WTRTI!"
+
+src "Your version is already up to date!"
+dst "У вас уже встановлена актуальна версія!"
+
+src "Would you like to Update?"
+dst "Бажаєте оновити програму?"
+
+src "Please visit the official website if you're using the app for the first time.\n\nIf you find the app useful, please consider supporting me on Patreon.\nYour contribution will help keep WTRTI development alive!\n\nThere is also a PRO version with more features you may enjoy."
+dst "Якщо ви запускаєте програму вперше, відвідайте офіційний сайт.\n\nЯкщо додаток корисний для вас, можете підтримати автора на Patreon.\n\nТакож існує PRO-версія з розширеними можливостями."
+
+
+[Update Period]
+src "never"
+dst "ніколи"
+
+src "startup"
+dst "при запуску"
+
+src "daily"
+dst "щодня"
+
+src "weekly"
+dst "щотижня"
+
+src "monthly"
+dst "щомісяця"
+
+
+[Add Indicator Window]
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+src "Indicator"
+dst "Індикатор"
+
+src "Units"
+dst "Одиниці"
+
+src "SI"
+dst "СІ"
+
+src "US"
+dst "US"
+
+src "All"
+dst "Усі"
+
+src "FM"
+dst "FM"
+
+src "Flight"
+dst "Політ"
+
+src "Controls"
+dst "Керування"
+
+src "Engine"
+dst "Двигун"
+
+src "Fuel"
+dst "Паливо"
+
+src "User made"
+dst "Користувацькі"
+
+src "Filter"
+dst "Фільтр"
+
+src "New indicator"
+dst "Новий індикатор"
+
+src "New"
+dst "Новий"
+
+src "Delete"
+dst "Видалити"
+
+src "Edit"
+dst "Редагувати"
+
+
+[Add Indicator Window Hints]
+src "- <Double-click> - add the indicator to the main list.\n- <RMB> - extra menu."
+dst "- <Подвійний клік> — додати індикатор до списку.\n- <ПКМ> — додаткове меню."
+
+src "ERROR: Indicator with kind of Name already exist."
+dst "ПОМИЛКА: індикатор із такою назвою вже існує."
+
+src "The selected Indicator will be deleted. Are you sure?"
+dst "Вибраний індикатор буде видалено. Ви впевнені?"
+
+
+[State Window]
+src "Save"
+dst "Зберегти"
+
+
+[State Window Hints]
+src "- <RMB> - saves parameter in clipboard."
+dst "- <ПКМ> — копіювати параметр у буфер обміну."
+
+
+[User Indicator Editor Window]
+src "State Key"
+dst "Ключ State"
+
+src "Precision"
+dst "Точність"
+
+src "Custom"
+dst "Користувацький"
+
+src "Lua-script"
+dst "Lua-скрипт"
+
+src "Units"
+dst "Одиниці"
+
+src "Name"
+dst "Назва"
+
+src "General"
+dst "Загальні"
+
+src "OSD"
+dst "OSD"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[User Indicator Editor Window Hints]
+src "Allows to set a parameter string for reading data from localhost:8111.\nUse \"State\" window (Press <F2> at the main window) to see which parameters are available.\n\nEmpty \"State Key\" - switches the indicator into \"label\" mode, which will only show OSD name and triggering an alerts.\n\nAdding \"%d\" to the \"State Key\", allows to read multiple parameters(e.g. multiple engines) with the same key.\n  Examples:\n    RPM %d\n    manifold_pressure%d\n    throttle %d, %%"
+dst "Дозволяє вказати ключ параметра для читання даних із localhost:8111.\nВідкрийте вікно «Стан» (<F2> у головному вікні), щоб побачити доступні параметри.\n\nПорожній «Ключ State» перемикає індикатор у режим «мітки» (лише назва в OSD та сповіщення).\n\nДодавання \"%d\" дозволяє читати кілька параметрів (напр., кілька двигунів).\n  Приклади:\n    RPM %d\n    manifold_pressure%d\n    throttle %d, %%"
+
+src "Lua-script, for custom processing of indicator values.\nSample file is located at:\n    Indicators\\\"Name\"\\update.lua\n\n<F9> at the main window - reload scripts."
+dst "Lua-скрипт для власної обробки значень індикатора.\nПриклад файлу:\n    Indicators\\\"Name\"\\update.lua\n\n<F9> у головному вікні — перезавантажити скрипти."
+
+
+[Settings Window]
+src "Update interval (ms)"
+dst "Інтервал оновлення (мс)"
+
+src "General"
+dst "Загальні"
+
+src "Network"
+dst "Мережа"
+
+src "Audio"
+dst "Звук"
+
+src "Theme"
+dst "Тема"
+
+src "Multi-value layout"
+dst "Розкладка мульти-значень"
+
+src "Name"
+dst "Назва"
+
+src "Value"
+dst "Значення"
+
+src "Units"
+dst "Одиниці"
+
+src "Set"
+dst "Задати"
+
+src "Add"
+dst "Додати"
+
+src "Delete"
+dst "Видалити"
+
+src "Color scheme"
+dst "Кольорова схема"
+
+src "Color editor"
+dst "Редактор кольорів"
+
+src "Color"
+dst "Колір"
+
+src "Opacity"
+dst "Прозорість"
+
+src "Colors"
+dst "Кольори"
+
+src "Color Name"
+dst "Назва кольору"
+
+src "Indicators in a row"
+dst "Індикаторів у рядку"
+
+src "All"
+dst "Усі"
+
+src "Separate"
+dst "Окремо"
+
+src "Hotkeys"
+dst "Гарячі клавіші"
+
+src "Value alignment"
+dst "Вирівнювання значень"
+
+src "Indicators interval"
+dst "Інтервал між індикаторами"
+
+src "Layout"
+dst "Розкладка"
+
+src "Frame"
+dst "Рамка"
+
+src "Scale"
+dst "Масштаб"
+
+src "Units Scale"
+dst "Масштаб одиниць"
+
+src "Show OSD"
+dst "Показувати OSD"
+
+src "Show units in OSD"
+dst "Показувати одиниці в OSD"
+
+src "X"
+dst "X"
+
+src "Y"
+dst "Y"
+
+src "Position"
+dst "Позиція"
+
+src "Benchmark mode"
+dst "Режим бенчмарку"
+
+src "Logging interval (ms)"
+dst "Інтервал запису (мс)"
+
+src "MER calculation"
+dst "Розрахунок MER"
+
+src "Apply"
+dst "Застосувати"
+
+src "Start minimized"
+dst "Запускати згорнутим"
+
+src "Minimize to notification area"
+dst "Згортати у трей"
+
+src "Close with the game"
+dst "Закривати разом із грою"
+
+src "Auto-load profiles"
+dst "Автозавантаження профілів"
+
+src "Default profiles"
+dst "Профілі за замовчуванням"
+
+src "Automatically Update Check"
+dst "Автоперевірка оновлень"
+
+src "Check for Updates"
+dst "Перевірити оновлення"
+
+src "Show values"
+dst "Показувати значення"
+
+src "Alert volume"
+dst "Гучність сповіщень"
+
+src "OSD"
+dst "OSD"
+
+src "OSD Type"
+dst "Тип OSD"
+
+src "Font"
+dst "Шрифт"
+
+src "Hide unavailable indicators"
+dst "Ховати недоступні індикатори"
+
+src "Status bar"
+dst "Рядок стану"
+
+src "Renderer"
+dst "Рендерер"
+
+src "Window mode"
+dst "Режим вікна"
+
+src "Group"
+dst "Група"
+
+src "Language"
+dst "Мова"
+
+src "Address"
+dst "Адреса"
+
+src "Advanced"
+dst "Додатково"
+
+src "FM mode"
+dst "Режим FM"
+
+src "VR mode"
+dst "Режим VR"
+
+src "\"Critical Flaps Speed\" always on"
+dst "«Крит. швидкість закрилків» завжди ввімк."
+
+src "\"Critical Gear Speed\" always on"
+dst "«Крит. швидкість шасі» завжди ввімк."
+
+src "Detecting broken Flaps"
+dst "Визначати відірвані закрилки"
+
+src "Detecting broken Landing Gear"
+dst "Визначати відірване шасі"
+
+src "Stop playing sounds when engine is off"
+dst "Не відтворювати звуки при вимкненому двигуні"
+
+src "Play sounds when Indicator is hidden"
+dst "Відтворювати звуки, коли індикатор приховано"
+
+src "Compositor"
+dst "Композитор"
+
+src "Handle data in every game mode"
+dst "Обробляти дані в усіх режимах гри"
+
+src "Use \"speed\" value"
+dst "Використовувати значення \"speed\""
+
+src "Crash Check System (experimental)"
+dst "Система виявлення падіння (експерим.)"
+
+src "Hide OSD when crashed"
+dst "Ховати OSD після падіння"
+
+src "TCP Listener"
+dst "TCP-сервер"
+
+src "Playback device"
+dst "Пристрій відтворення"
+
+src "Type"
+dst "Тип"
+
+src "Enable at startup"
+dst "Увімкнути при запуску"
+
+src "Disable at shutdown"
+dst "Вимкнути при закритті"
+
+src "Show group name"
+dst "Показувати назву групи"
+
+src "Creator"
+dst "Автор"
+
+src "Input poll interval (ms)"
+dst "Інтервал опитування вводу (мс)"
+
+src "None"
+dst "Немає"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Settings Window Hints]
+src "Allows to change the update interval (ms)."
+dst "Дозволяє змінити інтервал оновлення (мс)."
+
+src "List:\n  ENGN1, ENGN2, ENGN3, RPM1, RPM2, RMP3, etc\n\nShuffle (like in the game):\n  ENGN1, RPM1, ENGN2, RPM2, ENGN3, RPM3, etc"
+dst "Списком:\n  ДВИГ1, ДВИГ2, ДВИГ3, ОБ/ХВ1, ОБ/ХВ2, ОБ/ХВ3 тощо\n\nЧергування (як у грі):\n  ДВИГ1, ОБ/ХВ1, ДВИГ2, ОБ/ХВ2, ДВИГ3, ОБ/ХВ3 тощо"
+
+src "Allows changing of indicator Name color."
+dst "Змінює колір назви індикатора."
+
+src "Allows changing of indicator Value color."
+dst "Змінює колір значення індикатора."
+
+src "Allows changing of indicator Units color."
+dst "Змінює колір одиниць виміру."
+
+src "Saves current settings to the color slot."
+dst "Зберігає поточні налаштування у слот кольору."
+
+src "Allows changing opacity."
+dst "Змінює прозорість."
+
+src "Color slots."
+dst "Слоти кольорів."
+
+src "Allows you to assign a name to the color."
+dst "Дозволяє задати назву для кольору."
+
+src "The number of Indicators in a row."
+dst "Кількість індикаторів в одному рядку."
+
+src "Changes appearance of All indicators at once."
+dst "Змінює вигляд усіх індикаторів одночасно."
+
+src "Individual appearance of indicators.\n\nHints:\n- Individual settings of indicator are located at Indicator settings.\n- <Double-click> on indicator in main window - opens Indicator settings."
+dst "Індивідуальний вигляд індикаторів.\n\nПідказки:\n- Окремі параметри знаходяться в налаштуваннях індикатора.\n- <Подвійний клік> на індикаторі в головному вікні відкриває його налаштування."
+
+src "Value position."
+dst "Розташування значення."
+
+src "Interval between indicators in a row."
+dst "Проміжок між індикаторами в рядку."
+
+src "Allows to set per-group background/rectangle.\n\nWorks only for WTRTI OSD."
+dst "Дозволяє задати фон/рамку для групи.\n\nПрацює лише для вбудованого WTRTI OSD."
+
+src "Frame color."
+dst "Колір рамки."
+
+src "Frame line width.\n0 - filled rectangle."
+dst "Товщина лінії рамки.\n0 — заповнений прямокутник."
+
+src "Show OSD."
+dst "Показувати OSD."
+
+src "Show units in OSD."
+dst "Показувати одиниці в OSD."
+
+src "Position OSD along the X axis.\nYou can also write simple mathematical expressions using variables.\nVariables:\n  sw - screen width in pixels\n  sh - screen height in pixels\n  example:\n     (sw / 2) + 100\n\nHints:\n- <SHIFT>+<ALT>+<LEFT>/<RIGHT> - moves OSD along the X axis."
+dst "Позиція OSD по осі X.\nМожна використовувати прості математичні вирази:\n  sw — ширина екрана в пікселях\n  sh — висота екрана в пікселях\n  приклад: (sw / 2) + 100\n\nПідказка: <SHIFT>+<ALT>+<ВЛІВО>/<ВПРАВО> — зсув по осі X."
+
+src "Position OSD along the Y axis.\nYou can also write simple mathematical expressions using variables.\nVariables:\n  sw - screen width in pixels\n  sh - screen height in pixels\n  example:\n     (sw / 2) + 100\n\nHints:\n- <SHIFT>+<ALT>+<UP>/<DOWN> - moves OSD along the Y axis."
+dst "Позиція OSD по осі Y.\nМожна використовувати прості математичні вирази:\n  sw — ширина екрана в пікселях\n  sh — висота екрана в пікселях\n  приклад: (sw / 2) + 100\n\nПідказка: <SHIFT>+<ALT>+<ВГОРУ>/<ВНИЗ> — зсув по осі Y."
+
+src "Allows to change the logging interval (ms).\n\nHints:\n- Logging only works when \"Benchmark mode\" is enabled.\n- <CTRL>+<ALT>+B - Benchmark mode.\n- CSV file will be saved in the \"Logs\" folder."
+dst "Інтервал запису в лог (мс).\n\nПідказки:\n- Запис працює лише в режимі бенчмарку.\n- <CTRL>+<ALT>+B — увімкнути бенчмарк.\n- CSV-файл зберігається в папці «Logs»."
+
+src "Toggles Maneuvering Energy Retention calculation."
+dst "Вмикає/вимикає розрахунок збереження енергії в маневрі (MER)."
+
+src "Forces minimizing WTRTI to system tray area on startup."
+dst "Згортає WTRTI у системний трей при запуску."
+
+src "Closing the App after closing the game."
+dst "Закриває програму після виходу з гри."
+
+src "Automatically loading of vehicle profile, at beginning of a battle."
+dst "Автоматично завантажує профіль техніки на початку бою."
+
+src "Automatically check for updates"
+dst "Автоматично перевіряти оновлення"
+
+src "Show values in the main list."
+dst "Показувати поточні значення в головному списку."
+
+src "- None - completely disable OSD.\n- RTSS - Requires \"Rivatuner Statistics Server\" to be installed and launched.\n- WTRTI - Built-in OSD. Only works when \"Fullscreen Window\" mode is enabled.\n\nHints:\n- <ALT>+<PrtScr> - makes screenshot.\n- Screenshot will be saved in the \"Screenshots\" folder."
+dst "- Немає — повністю вимкнути OSD.\n- RTSS — потрібен запущений Rivatuner Statistics Server.\n- WTRTI — вбудований OSD (працює в режимі «Повноекранне вікно»).\n\nПідказки:\n- <ALT>+<PrtScr> — знімок екрана в папку «Screenshots»."
+
+src "Allows changing font and size of font."
+dst "Змінює шрифт та його розмір."
+
+src "Automatically hides unavailable indicators in OSD."
+dst "Автоматично ховає недоступні індикатори в OSD."
+
+src "Borderless - requires Compositor to be enabled. Also, make sure the game is in 'Fullscreen Window' mode."
+dst "Без рамки — потрібен увімкнений композитор та режим гри «Повноекранне вікно»."
+
+src "Allows selecting language for user interface."
+dst "Вибір мови інтерфейсу."
+
+src "IP address."
+dst "IP-адреса."
+
+src "Port number."
+dst "Номер порту."
+
+src "Additional indicators for \"Test flight\".\n\nSee README.txt file for more information"
+dst "Додаткові індикатори для «Тестового польоту».\n\nДив. файл README.txt."
+
+src "VR capabilities.\n\nSee README.txt file for more information"
+dst "Можливості VR.\n\nДив. файл README.txt."
+
+src "Makes the \"Critical Flaps Speed\" indicator to show the value even when the Flaps are at 0% position."
+dst "Показує «Критичну швидкість закрилків», навіть коли закрилки повністю прибрані (0%)."
+
+src "Makes the \"Critical Gear Speed\" indicator to show the value even when the Gear is at 0% position."
+dst "Показує «Критичну швидкість шасі», навіть коли шасі повністю прибрані (0%)."
+
+src "Determines when you exceed the critical Flaps speed for more than 10 seconds, and sets the \"Flaps, %\" indicator to 0% (N/A)."
+dst "Визначає перевищення критичної швидкості закрилків понад 10 секунд і скидає «Закрилки, %» у 0% (Н/Д)."
+
+src "Determines when you exceed the critical Gear speed for more than 10 seconds, and sets the \"Gear, %\" indicator to 0% (N/A)."
+dst "Визначає перевищення критичної швидкості шасі понад 10 секунд і скидає «Шасі, %» у 0% (Н/Д)."
+
+src "Try to retrieve and process data in each game mode (air, ground, fleet), which causes Overlay to be displayed in each game mode."
+dst "Обробляє дані в усіх режимах гри (авіація, наземна техніка, флот)."
+
+src "(WT only)\n\nImproves speed indicators accuracy, but may not work properly in some cases (VTOL aircraft)."
+dst "(Тільки для WT)\n\nПідвищує точність індикаторів швидкості, але може некоректно працювати на СВЗП (VTOL)."
+
+src "Detects when an airplane was crashed."
+dst "Визначає момент падіння літака."
+
+src "TCP Listener required for DCS World support."
+dst "TCP-сервер потрібен для підтримки DCS World."
+
+src "TCP Listener Port"
+dst "Порт TCP-сервера"
+
+src "Audio playback device"
+dst "Пристрій відтворення звуку"
+
+src "Convert Group Position:\n  Absolute <-> Relative"
+dst "Конвертувати позицію групи:\n  Абсолютна <-> Відносна"
+
+src "Press \"Delete\" key to clear the hotkey."
+dst "Натисніть «Delete», щоб очистити гарячу клавішу."
+
+
+[Font Settings Window]
+src "Font"
+dst "Шрифт"
+
+src "Style"
+dst "Стиль"
+
+src "VSpace"
+dst "Вертикальний відступ"
+
+src "Size"
+dst "Розмір"
+
+src "Outline"
+dst "Обведення"
+
+src "Sample"
+dst "Зразок"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Font Settings Window Hints]
+src "Allows changing font."
+dst "Змінює шрифт."
+
+src "Allows changing font style."
+dst "Змінює стиль шрифту."
+
+src "Allows changing font size."
+dst "Змінює розмір шрифту."
+
+
+[Group Settings Window]
+src "Add"
+dst "Додати"
+
+src "Delete"
+dst "Видалити"
+
+src "Set"
+dst "Задати"
+
+src "Groups"
+dst "Групи"
+
+src "Name:"
+dst "Назва:"
+
+
+[Group Settings Window Hints]
+src "Add a new Group"
+dst "Додати нову групу"
+
+src "Delete the Group"
+dst "Видалити групу"
+
+src "The selected Group will be deleted. Are you sure?"
+dst "Вибрану групу буде видалено. Ви впевнені?"
+
+src "Set a name"
+dst "Задати назву"
+
+src "Group name"
+dst "Назва групи"
+
+
+[Group Multi-Value Layout]
+src "List"
+dst "Список"
+
+src "Shuffle"
+dst "Чергування"
+
+
+[Default Profile Settings Window]
+src "Prop"
+dst "Поршневий"
+
+src "Jet"
+dst "Реактивний"
+
+src "Fighter"
+dst "Винищувач"
+
+src "Strike"
+dst "Штурмовик"
+
+src "Bomber"
+dst "Бомбардувальник"
+
+src "Helicopter"
+dst "Гелікоптер"
+
+src "By Aircraft type"
+dst "За типом літака"
+
+src "By Propulsion"
+dst "За типом двигуна"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Hotkey Settings Window]
+src "Toggle"
+dst "Перемикання"
+
+src "Hold"
+dst "Утримання"
+
+src "General"
+dst "Загальні"
+
+src "Play Sounds"
+dst "Відтворювати звуки"
+
+src "OSD"
+dst "OSD"
+
+src "Show"
+dst "Показати"
+
+src "Hide"
+dst "Сховати"
+
+src "Benchmark mode"
+dst "Режим бенчмарку"
+
+src "Activate"
+dst "Активувати"
+
+src "Logging"
+dst "Запис логів"
+
+src "Vehicle Information"
+dst "Інформація про техніку"
+
+src "Show in OSD"
+dst "Показувати в OSD"
+
+src "Loading profiles"
+dst "Завантаження профілів"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Hotkey Settings Window Hints]
+src "Press Delete - to disable hotkey."
+dst "Натисніть Delete, щоб вимкнути гарячу клавішу."
+
+src "Activate Benchmark Mode"
+dst "Активувати режим бенчмарку"
+
+src "Allows you to assign a key to toggle logging process.\n\nHints:\n- Logging is activated only in Benchmark mode.\n- <CTRL>+<ALT>+B - activates Benchmark mode."
+dst "Призначає клавішу для ввімкнення/вимкнення запису логів.\n\nПідказки:\n- Запис працює лише в режимі бенчмарку.\n- <CTRL>+<ALT>+B — режим бенчмарку."
+
+
+[Status Bar Settings Window]
+src "Position"
+dst "Позиція"
+
+src "Color"
+dst "Колір"
+
+src "Opacity"
+dst "Прозорість"
+
+src "Scale"
+dst "Масштаб"
+
+src "Show"
+dst "Показати"
+
+src "- Vehicle name"
+dst "- Назва техніки"
+
+src "- Profile name"
+dst "- Назва профілю"
+
+src "- Update time(ms)"
+dst "- Час оновлення (мс)"
+
+src "- System time"
+dst "- Системний час"
+
+src "Preview:"
+dst "Попередній перегляд:"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Status Bar Settings Window Hints]
+src "Changes transparency of the status bar font"
+dst "Змінює прозорість шрифту рядка стану"
+
+
+[Indicator Settings Window]
+src "Show in OSD"
+dst "Показувати в OSD"
+
+src "General"
+dst "Загальні"
+
+src "Group"
+dst "Група"
+
+src "Color"
+dst "Колір"
+
+src "Logging"
+dst "Запис логів"
+
+src "OSD"
+dst "OSD"
+
+src "Override Name"
+dst "Перевизначити назву"
+
+src "Override Units"
+dst "Перевизначити одиниці"
+
+src "Hide if unavailable"
+dst "Сховати, якщо недоступний"
+
+src "Hide if value"
+dst "Сховати, якщо значення"
+
+src "Inverse"
+dst "Інверсія"
+
+src "Range"
+dst "Діапазон"
+
+src "Multi-condition operator"
+dst "Оператор умов"
+
+src "<This Indicator>"
+dst "<Цей індикатор>"
+
+src "Value Multiplier"
+dst "Множник значення"
+
+src "Precision"
+dst "Точність"
+
+src "Multi-value style"
+dst "Стиль мульти-значень"
+
+src "Percentage of difference"
+dst "Відсоток різниці"
+
+src "Alert"
+dst "Сповіщення"
+
+src "Delay"
+dst "Затримка"
+
+src "Conditions"
+dst "Умови"
+
+src "Expr"
+dst "Умова"
+
+src "Add"
+dst "Додати"
+
+src "Delete"
+dst "Видалити"
+
+src "Settings"
+dst "Налаштування"
+
+src "Name"
+dst "Назва"
+
+src "Value"
+dst "Значення"
+
+src "Units"
+dst "Одиниці"
+
+src "Advanced"
+dst "Додатково"
+
+src "In \"State\" list"
+dst "У списку «Стан»"
+
+src "Absolute Value"
+dst "Абсолютне значення"
+
+src "Value Filtering"
+dst "Фільтрація значення"
+
+src "Smoothing factor"
+dst "Коефіцієнт згладжування"
+
+src "Display"
+dst "Відображення"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+src "Apply"
+dst "Застосувати"
+
+
+[Indicator Settings Window Hints]
+src "Shows in OSD currently selected indicator."
+dst "Показує вибраний індикатор в OSD."
+
+src "Allows changing indicators group."
+dst "Змінює групу індикатора."
+
+src "Logging current indicator.\n\nHints:\n - Requires \"Benchmark mode\" to be enabled.\n - <CTRL>+<ALT>+B - Benchmark mode."
+dst "Записувати поточний індикатор у лог.\n\nПідказки:\n- Потрібен увімкнений режим бенчмарку.\n- <CTRL>+<ALT>+B — бенчмарк."
+
+src "Overrides the Name you see in the Overlay.\n\nNote: RTSS supports only ASCII characters."
+dst "Замінює назву індикатора в оверлеї.\n\nПримітка: RTSS підтримує лише символи ASCII."
+
+src "Overrides the Units you see in the Overlay.\n\nNote: RTSS supports only ASCII characters."
+dst "Замінює одиниці виміру в оверлеї.\n\nПримітка: RTSS підтримує лише символи ASCII."
+
+src "Hides the indicator if the value matches condition."
+dst "Приховує індикатор, якщо значення відповідає умові."
+
+src "= -- (x = a) or (x = b)\n< -- a < x < b\n> -- (x < a) or (x > b)\n\na -- first condition value.\nb -- second condition value.\nx -- indicator value."
+dst "= — (x = a) або (x = b)\n< — a < x < b\n> — (x < a) або (x > b)\n\na — перше значення умови.\nb — друге значення умови.\nx — значення індикатора."
+
+src "Allows you to change logical operator for multiple conditions.\n\nAND -- cond1 AND cond2 AND cond3 etc.\nOR  -- cond1 OR cond2 OR cond3 etc."
+dst "Логічний оператор для кількох умов.\n\nІ — умова1 І умова2 І умова3 тощо.\nАБО — умова1 АБО умова2 АБО умова3 тощо."
+
+src "Factor that will be multiplied by the indicator value.\nThis will allow conversion of the indicator value into other units(meters->kilometers)."
+dst "Коефіцієнт множення для значення індикатора (напр., переведення метрів у кілометри)."
+
+src "Allows changing how is Multi-value shows in OSD.\n\n - All - shows All values of indicator.\n - All-Conditionally - shows all values if one of the values is different to others, otherwise shows maximum.\n - First - shows only First value.\n - Average - shows Average of all values.\n - Sum - shows Sum of all values.\n - Sum-Conditionally - shows all values if one of the values is different to others, otherwise shows Sum of all values.\n - Lowest - shows the Lowest value of all.\n - Highest - shows the Highest value of all."
+dst "Відображення кількох значень в OSD:\n - Усі — показує всі значення.\n - Усі (умовно) — усі, якщо відрізняються, інакше максимум.\n - Перше — лише перше.\n - Середнє — середнє значення.\n - Сума — сума всіх значень.\n - Сума (умовно) — усі, якщо відрізняються, інакше сума.\n - Мінімум — найменше.\n - Максимум — найбільше."
+
+src "Percentage of difference at which all values are displayed."
+dst "Відсоток різниці, за якого показуються всі значення."
+
+src "Allows you to set a delay for triggering an alert.\nN*(Update interval)"
+dst "Затримка спрацювання сповіщення.\nN*(Інтервал оновлення)"
+
+src "The conditions are checked from top to bottom.\nOnly the last TRUE condition will be triggered."
+dst "Умови перевіряються згори донизу.\nСпрацьовує лише остання ІСТИННА умова."
+
+src "The selected Alert will be deleted. Are you sure?"
+dst "Вибране сповіщення буде видалено. Ви впевнені?"
+
+src "Indicator Name color."
+dst "Колір назви індикатора."
+
+src "Indicator Value color."
+dst "Колір значення індикатора."
+
+src "Indicator Units color."
+dst "Колір одиниць виміру."
+
+src "This option allows to place the indicator's Value to the \"State\" list (<F2> at the main window)."
+dst "Додає значення індикатора до списку «Стан» (<F2> у головному вікні)."
+
+src "Modulus"
+dst "Модуль (без знака)"
+
+src "Value filtering with 'Exponential moving average'"
+dst "Згладжування експоненційним ковзним середнім"
+
+src "0 < alpha < 1\n    where 'alpha' is the smoothing factor.\nThe higher the alpha, the less 'smooth' the output value."
+dst "0 < alpha < 1\n    де «alpha» — коефіцієнт згладжування.\nЩо більше alpha, то менш плавне значення."
+
+
+[Indicator Multi-Value Style]
+src "All"
+dst "Усі"
+
+src "All-Cond"
+dst "Усі (ум.)"
+
+src "First"
+dst "Перше"
+
+src "Average"
+dst "Середнє"
+
+src "Sum"
+dst "Сума"
+
+src "Sum-Cond"
+dst "Сума (ум.)"
+
+src "Lowest"
+dst "Мінімум"
+
+src "Highest"
+dst "Максимум"
+
+
+[Indicator Alert Settings Window]
+src "Name"
+dst "Назва"
+
+src "Value"
+dst "Значення"
+
+src "Units"
+dst "Одиниці"
+
+src "Color"
+dst "Колір"
+
+src "Range"
+dst "Діапазон"
+
+src "If Value"
+dst "Якщо значення"
+
+src "Any"
+dst "Будь-яке"
+
+src "Condition for"
+dst "Умова для"
+
+src "Indicator"
+dst "Індикатор"
+
+src "Add"
+dst "Додати"
+
+src "Delete"
+dst "Видалити"
+
+src "Edit"
+dst "Редагувати"
+
+src "Multi-dep Operator"
+dst "Оператор залежностей"
+
+src "And depends on"
+dst "Та залежить від"
+
+src "Blink interval"
+dst "Інтервал блимання"
+
+src "Play Sound"
+dst "Звук"
+
+src "Repeat"
+dst "Повторювати"
+
+src "To the Queue"
+dst "У чергу"
+
+src "Priority"
+dst "Пріоритет"
+
+src "High"
+dst "Високий"
+
+src "Normal"
+dst "Звичайний"
+
+src "Low"
+dst "Низький"
+
+src "AND"
+dst "І"
+
+src "OR"
+dst "АБО"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Indicator Alert Settings Window Hints]
+src "= -- (x = a) or (x = b)\n< -- a < x < b\n> -- (x < a) or (x > b)\n\na -- first condition value.\nb -- second condition value.\nx -- indicator value."
+dst "= — (x = a) або (x = b)\n< — a < x < b\n> — (x < a) або (x > b)\n\na — перше значення умови.\nb — друге значення умови.\nx — значення індикатора."
+
+src "Trigger this condition only for a specific value (index), e.g: THR1 or THR3"
+dst "Застосовувати умову лише до певного значення (індексу), напр. ГАЗ1 або ГАЗ3"
+
+src "Allows you to change logical operator for multiple dependencies.\n\nAND -- cond1 AND cond2 AND cond3 etc.\nOR  -- cond1 OR cond2 OR cond3 etc."
+dst "Логічний оператор для кількох залежностей.\n\nІ — умова1 І умова2 тощо.\nАБО — умова1 АБО умова2 тощо."
+
+src "Allows you to set a blink interval.\nN*(Update interval).\nIf \"Update interval\" is less than 100ms, the blink interval will be N*100ms."
+dst "Інтервал блимання.\nN*(Інтервал оновлення).\nЯкщо інтервал оновлення < 100 мс, використовується N*100 мс."
+
+src "You can place a sound files in the \"Sounds\" folder, the app will automatically detect them when it starts."
+dst "Покладіть звукові файли в папку «Sounds» — програма знайде їх при запуску."
+
+src "Repeat interval.\nN*(Update interval).\n0 - seamless loop.\nIf \"Update interval\" is less than 100ms, the repeat interval will be N*100ms."
+dst "Інтервал повтору.\nN*(Інтервал оновлення).\n0 — безперервний повтор.\nЯкщо інтервал оновлення < 100 мс, використовується N*100 мс."
+
+src "Add Sound to the Queue."
+dst "Додати звук у чергу."
+
+src "Priority:\n  Low - play sound only when no other sound is playing.\n  Normal - simply add sound to the queue."
+dst "Пріоритет:\n  Низький — грати, лише якщо немає інших звуків.\n  Звичайний — просто додати в чергу."
+
+
+[Indicator Alert Dependence Window]
+src "Range"
+dst "Діапазон"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Indicator Alert Dependence Window Hints]
+src "= -- (x = a) or (x = b)\n< -- a < x < b\n> -- (x < a) or (x > b)\n\na -- first condition value.\nb -- second condition value.\nx -- indicator value."
+dst "= — (x = a) або (x = b)\n< — a < x < b\n> — (x < a) або (x > b)\n\na — перше значення умови.\nb — друге значення умови.\nx — значення індикатора."
+
+
+[Game Chat Window]
+src "Logging"
+dst "Запис логів"
+
+src "Sender"
+dst "Відправник"
+
+src "Message"
+dst "Повідомлення"
+
+src "Save"
+dst "Зберегти"
+
+src "Settings"
+dst "Налаштування"
+
+
+[Game Chat Window Hints]
+src "Hints:\n- <Double-click> - opens in web browser Translate page, with translated message.\n-  ALT + <Double-click> - translate message in alternative mode.\n- <RMB> - saves message in clipboard."
+dst "Підказки:\n- <Подвійний клік> — відкрити переклад у браузері.\n- ALT+<Подвійний клік> — альтернативний режим перекладу.\n- <ПКМ> — копіювати в буфер обміну."
+
+
+[Game Chat Settings Window]
+src "General"
+dst "Загальні"
+
+src "Open at startup"
+dst "Відкривати при запуску"
+
+src "Logging"
+dst "Запис логів"
+
+src "Window"
+dst "Вікно"
+
+src "Topmost"
+dst "Поверх усіх вікон"
+
+src "Ignore cursor"
+dst "Ігнорувати курсор"
+
+src "Borderless"
+dst "Без рамки"
+
+src "Opacity"
+dst "Прозорість"
+
+src "Text size"
+dst "Розмір тексту"
+
+src "Translate"
+dst "Переклад"
+
+src "Browser"
+dst "Браузер"
+
+src "Service"
+dst "Сервіс"
+
+src "Instance"
+dst "Інстанс"
+
+src "Language"
+dst "Мова"
+
+src "In-app"
+dst "У додатку"
+
+src "Custom code"
+dst "Код мови"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Game Chat Settings Window Hints]
+src "Open window when application starts."
+dst "Відкривати вікно при запуску програми."
+
+src "Makes the window topmost when you in a battle."
+dst "Тримати вікно поверх гри під час бою."
+
+src "Ignores cursor when the window is topmost"
+dst "Пропускати кліки крізь вікно, коли воно поверх гри"
+
+src "F11 - toggles Borderless mode.\nALT-(LMB on menu bar) - moves the window."
+dst "F11 — режим без рамки.\nALT+<ЛКМ по меню> — перемістити вікно."
+
+src "Changes transparency of the window"
+dst "Змінює прозорість вікна"
+
+src "Translating a message in the Browser in the selected Service."
+dst "Переклад повідомлення в браузері через вибраний сервіс."
+
+src "Translating a message by SimplyTranslate.org and display it in the app."
+dst "Переклад через SimplyTranslate.org з виводом прямо в додатку."
+
+src "Language Code (ISO-639), e.g.: en, de, uk"
+dst "Код мови (ISO-639), напр.: en, de, uk"
+
+
+[Game Chat Translate Service]
+src "Google Translate"
+dst "Google Перекладач"
+
+src "Bing Translator"
+dst "Bing Перекладач"
+
+
+[Game Chat Translate Language]
+src "English"
+dst "Англійська"
+
+src "French"
+dst "Французька"
+
+src "German"
+dst "Німецька"
+
+src "Japanese"
+dst "Японська"
+
+src "Korean"
+dst "Корейська"
+
+src "Polish"
+dst "Польська"
+
+src "Ukrainian"
+dst "Українська"
+
+src "Spanish"
+dst "Іспанська"
+
+src "Chinese (Simplified)"
+dst "Китайська (спрощена)"
+
+src "Russian"
+dst "Російська"
+
+
+[Battle Log Window]
+src "Save"
+dst "Зберегти"
+
+src "Settings"
+dst "Налаштування"
+
+
+[Battle Log Window Hints]
+src "Hints:\n- <RMB> - saves message in clipboard."
+dst "Підказки:\n- <ПКМ> — копіювати повідомлення в буфер обміну."
+
+
+[Battle Log Settings Window]
+src "General"
+dst "Загальні"
+
+src "Open at startup"
+dst "Відкривати при запуску"
+
+src "Logging"
+dst "Запис логів"
+
+src "Window"
+dst "Вікно"
+
+src "Topmost"
+dst "Поверх усіх вікон"
+
+src "Ignore cursor"
+dst "Ігнорувати курсор"
+
+src "Borderless"
+dst "Без рамки"
+
+src "Opacity"
+dst "Прозорість"
+
+src "Text size"
+dst "Розмір тексту"
+
+src "Highlights"
+dst "Підсвітка"
+
+src "Keyword"
+dst "Ключове слово"
+
+src "Foreground"
+dst "Колір тексту"
+
+src "Background"
+dst "Колір фону"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Battle Log Settings Window Hints]
+src "Open window when application starts."
+dst "Відкривати вікно при запуску програми."
+
+src "Makes the window topmost when you in a battle."
+dst "Тримати вікно поверх гри під час бою."
+
+src "Ignores cursor when the window is topmost"
+dst "Пропускати кліки крізь вікно, коли воно поверх гри"
+
+src "F11 - toggles Borderless mode.\nALT-(LMB on menu bar) - moves the window."
+dst "F11 — режим без рамки.\nALT+<ЛКМ по меню> — перемістити вікно."
+
+src "Changes transparency of the window"
+dst "Змінює прозорість вікна"
+
+
+[Vehicle Information Window]
+src "Reset"
+dst "Скинути"
+
+src "General"
+dst "Загальні"
+
+src "Disclaimer"
+dst "Застереження"
+
+src "Dimensions"
+dst "Габарити"
+
+src "Length"
+dst "Довжина"
+
+src "Wing span"
+dst "Розмах крила"
+
+src "Wing area"
+dst "Площа крила"
+
+src "Vehicle Information"
+dst "Інформація про техніку"
+
+src "Name"
+dst "Назва"
+
+src "Vehicle"
+dst "Техніка"
+
+src "Mass"
+dst "Маса"
+
+src "Empty mass"
+dst "Маса порожнього"
+
+src "Total Mass (approx.)"
+dst "Загальна маса (прибл.)"
+
+src "Max Fuel mass"
+dst "Макс. маса палива"
+
+src "Critical overload"
+dst "Критичне перевантаження"
+
+src "At mass"
+dst "При масі"
+
+src "Min Sweep"
+dst "Мін. стрілоподібність"
+
+src "Max Sweep"
+dst "Макс. стрілоподібність"
+
+src "Positive"
+dst "Додатне"
+
+src "Negative"
+dst "Від'ємне"
+
+src "Critical speed"
+dst "Критична швидкість"
+
+src "Structural"
+dst "Конструкційна"
+
+src "Mach"
+dst "Число Маха"
+
+src "Gear"
+dst "Шасі"
+
+src "Flaps"
+dst "Закрилки"
+
+src "Combat"
+dst "Бойові"
+
+src "Takeoff"
+dst "Злітні"
+
+src "Landing"
+dst "Посадкові"
+
+src "Critical Angle of Attack"
+dst "Критичний кут атаки"
+
+src "No Flaps"
+dst "Без закрилків"
+
+src "Full Flaps"
+dst "Повні закрилки"
+
+src "Settings"
+dst "Налаштування"
+
+src "Database"
+dst "База даних"
+
+src "Download Update"
+dst "Завантажити оновлення"
+
+src "Use the generated"
+dst "Використати згенеровану"
+
+src "Select the \"flightmodels\" folder"
+dst "Виберіть папку «flightmodels»"
+
+src "Database is already up to date!"
+dst "База даних уже актуальна!"
+
+src "Cannot connect to the server!"
+dst "Не вдалося підключитися до сервера!"
+
+src "Database has been successfully Updated!"
+dst "Базу даних успішно оновлено!"
+
+src "Checking for updates"
+dst "Перевірка оновлень"
+
+src "ERROR:"
+dst "ПОМИЛКА:"
+
+src "Wrong path"
+dst "Невірний шлях"
+
+src "Starting"
+dst "Запуск"
+
+src "Building"
+dst "Збірка"
+
+src "Downloading"
+dst "Завантаження"
+
+src "Loading"
+dst "Завантаження"
+
+src "FM names"
+dst "Назви FM"
+
+src "FM data"
+dst "Дані FM"
+
+src "N/A"
+dst "Н/Д"
+
+src "Built-in"
+dst "Вбудована"
+
+
+[Vehicle Information Window Hints]
+src "Resets to the currently used vehicle."
+dst "Скидає вибір до поточної техніки."
+
+src "This information depends on the database created by this app.\n\nPlease do NOT use it to make bug reports to the game developers!"
+dst "Ця інформація базується на базі даних WTRTI.\n\nБудь ласка, НЕ використовуйте її для баг-репортів розробникам гри!"
+
+
+[Vehicle Information Settings Window]
+src "General"
+dst "Загальні"
+
+src "Database"
+dst "База даних"
+
+src "Update checking"
+dst "Перевірка оновлень"
+
+src "Use internal FM names"
+dst "Використовувати внутрішні назви FM"
+
+src "Units"
+dst "Одиниці"
+
+src "Speed"
+dst "Швидкість"
+
+src "Mass"
+dst "Маса"
+
+src "Length"
+dst "Довжина"
+
+src "OSD"
+dst "OSD"
+
+src "Position"
+dst "Позиція"
+
+src "Show Dimensions"
+dst "Показувати габарити"
+
+src "Show Mass"
+dst "Показувати масу"
+
+src "OK"
+dst "OK"
+
+src "Cancel"
+dst "Скасувати"
+
+
+[Vehicle Information Settings Window Hints]
+src "Allows you to select the database update checking period."
+dst "Період перевірки оновлень бази даних."
+
+src "Show internal FM names in the vehicles list."
+dst "Показувати внутрішні назви FM у списку техніки."
+
+
+[VR Settings Window]
+src "General"
+dst "Загальні"
+
+src "VR settings in a Profile"
+dst "Зберігати VR-налаштування у профілі"
+
+src "Tracked device"
+dst "Відстежуваний пристрій"
+
+src "None"
+dst "Немає"
+
+src "HMD"
+dst "Шолом (HMD)"
+
+src "Left"
+dst "Лівий"
+
+src "Right"
+dst "Правий"
+
+src "Overlay"
+dst "Оверлей"
+
+src "Position"
+dst "Позиція"
+
+src "Rotation"
+dst "Обертання"
+
+src "Size"
+dst "Розмір"
+
+src "Opacity"
+dst "Прозорість"
+
+src "Curvature"
+dst "Вигин"
+
+src "Side by Side"
+dst "Пліч-о-пліч (SBS)"
+
+src "Reset"
+dst "Скинути"
+
+src "Close"
+dst "Закрити"
+
+src "Apply"
+dst "Застосувати"
+
+
+[VR Settings Window Hints]
+src "Saves VR settings in a Profile and loads them from a Profile."
+dst "Зберігає й завантажує VR-налаштування разом із профілем."
+
+src "Overlay freely placed in space."
+dst "Оверлей вільно розміщено у просторі."
+
+src "Overlay attached to HMD.\n\nHint:\n<CTRL>-<ALT>-V - toggles \"HMD tracking\" mode.\n<CTRL>-<ALT>-S - saves overlay's position."
+dst "Оверлей прикріплено до шолома (HMD).\n\nПідказки:\n<CTRL>+<ALT>+V — режим стеження за HMD.\n<CTRL>+<ALT>+S — зберегти позицію."
+
+src "Overlay attached to left controller.\n\nHint:\n<CTRL>-<ALT>-Z - toggles \"Left controller tracking\" mode.\n<CTRL>-<ALT>-S - saves overlay's position."
+dst "Оверлей прикріплено до лівого контролера.\n\nПідказки:\n<CTRL>+<ALT>+Z — стеження за лівим контролером.\n<CTRL>+<ALT>+S — зберегти позицію."
+
+src "Overlay attached to right controller.\n\nHint:\n<CTRL>-<ALT>-X - toggles \"Right controller tracking\" mode.\n<CTRL>-<ALT>-S - saves overlay's position."
+dst "Оверлей прикріплено до правого контролера.\n\nПідказки:\n<CTRL>+<ALT>+X — стеження за правим контролером.\n<CTRL>+<ALT>+S — зберегти позицію."
+
+src "X axis\n\nHint:\n<SHIFT>-<ALT>-<LEFT/RIGHT> - moves overlay on X axis."
+dst "Вісь X\n\nПідказка: <SHIFT>+<ALT>+<ВЛІВО/ВПРАВО> — зсув по X."
+
+src "Y axis\n\nHint:\n<SHIFT>-<ALT>-<UP/DOWN> - moves overlay on Y axis."
+dst "Вісь Y\n\nПідказка: <SHIFT>+<ALT>+<ВГОРУ/ВНИЗ> — зсув по Y."
+
+src "Z axis\n\nHint:\n<SHIFT>-<ALT>-<PAGE UP/PAGE DOWN> - moves overlay on Z axis."
+dst "Вісь Z\n\nПідказка: <SHIFT>+<ALT>+<PAGE UP/PAGE DOWN> — зсув по Z."
+
+src "X axis, degrees"
+dst "Вісь X, град"
+
+src "Y axis, degrees"
+dst "Вісь Y, град"
+
+src "Z axis, degrees"
+dst "Вісь Z, град"
+
+src "Overlay's size in meters.\n\nHint:\n<SHIFT>-<ALT>-Q - decrease overlay's size.\n<SHIFT>-<ALT>-E - increase overlay's size."
+dst "Розмір оверлею в метрах.\n\nПідказки:\n<SHIFT>+<ALT>+Q — зменшити.\n<SHIFT>+<ALT>+E — збільшити."
+
+src "Allows information to be displayed separately in each eye.\n\nRenders 50% of the overlay in each eye, side by side.\n\n - Enabled - left / right.\n - Crossed - right / left."
+dst "Відображення окремо для кожного ока (Side by Side).\n\n - Увімкнено — ліво / право.\n - Перехресно — право / ліво."
+
+src "Reset current settings to defaults?"
+dst "Скинути поточні налаштування до стандартних?"
+
+
