@@ -8,10 +8,90 @@ import signal
 import subprocess
 import sys
 import threading
+from ctypes import wintypes
 from pathlib import Path
 from typing import Any
 
-from proxy import _parse_host_port, create_server
+from proxy import ProxyCore, _parse_host_port, create_server
+
+_GWL_EXSTYLE = -20
+_GW_HWNDPREV = 3
+_WS_EX_TOPMOST = 0x00000008
+_SWP_NOSIZE = 0x0001
+_SWP_NOMOVE = 0x0002
+_SWP_NOACTIVATE = 0x0010
+_SWP_SHOWWINDOW = 0x0040
+_HWND_TOPMOST = wintypes.HWND(-1)
+
+_user32 = ctypes.windll.user32
+_user32.FindWindowW.argtypes = [wintypes.LPCWSTR, wintypes.LPCWSTR]
+_user32.FindWindowW.restype = wintypes.HWND
+_user32.GetForegroundWindow.argtypes = []
+_user32.GetForegroundWindow.restype = wintypes.HWND
+_user32.GetWindow.argtypes = [wintypes.HWND, wintypes.UINT]
+_user32.GetWindow.restype = wintypes.HWND
+_user32.GetWindowLongW.argtypes = [wintypes.HWND, ctypes.c_int]
+_user32.GetWindowLongW.restype = wintypes.LONG
+_user32.IsWindowVisible.argtypes = [wintypes.HWND]
+_user32.IsWindowVisible.restype = wintypes.BOOL
+_user32.SetWindowPos.argtypes = [
+    wintypes.HWND,
+    wintypes.HWND,
+    ctypes.c_int,
+    ctypes.c_int,
+    ctypes.c_int,
+    ctypes.c_int,
+    wintypes.UINT,
+]
+_user32.SetWindowPos.restype = wintypes.BOOL
+
+
+def _is_window_above(top_hwnd: int, bottom_hwnd: int) -> bool:
+    """Return True if top_hwnd appears above bottom_hwnd in Win32 Z-order."""
+    curr = _user32.GetWindow(bottom_hwnd, _GW_HWNDPREV)
+    for _ in range(50):
+        if not curr:
+            return False
+        if curr == top_hwnd:
+            return True
+        curr = _user32.GetWindow(curr, _GW_HWNDPREV)
+    return False
+
+
+def _osd_topmost_watchdog(core: ProxyCore | None, stop_event: threading.Event) -> None:
+    """Keep WTRTI's OSD window pinned above War Thunder when the game is foreground.
+
+    WTRTI v2.3.4 occasionally drops WS_EX_TOPMOST / visibility on WTRTIOSDClass
+    when WTRTIMainWindow goes behind War Thunder. This watchdog only calls
+    SetWindowPos on WTRTIOSDClass and never touches aces.exe.
+    """
+    while not stop_event.wait(0.25):
+        try:
+            wt = _user32.FindWindowW("DagorWClass", None)
+            if not wt:
+                continue
+            fg = _user32.GetForegroundWindow()
+            if fg != wt:
+                continue
+            if core is not None and core.mode not in ("PASSTHROUGH", "FALLBACK_SYNTH"):
+                continue
+            osd = _user32.FindWindowW("WTRTIOSDClass", None)
+            if not osd:
+                continue
+            is_vis = bool(_user32.IsWindowVisible(osd))
+            is_topmost = bool(_user32.GetWindowLongW(osd, _GWL_EXSTYLE) & _WS_EX_TOPMOST)
+            if not is_vis or not is_topmost or _is_window_above(wt, osd):
+                _user32.SetWindowPos(
+                    osd,
+                    _HWND_TOPMOST,
+                    0,
+                    0,
+                    0,
+                    0,
+                    _SWP_NOMOVE | _SWP_NOSIZE | _SWP_NOACTIVATE | _SWP_SHOWWINDOW,
+                )
+        except Exception:
+            continue
 
 
 def _app_root() -> Path:
@@ -117,6 +197,14 @@ def main() -> int:
         )
         server_thread.start()
 
+    watchdog_stop = threading.Event()
+    watchdog_thread = threading.Thread(
+        target=_osd_topmost_watchdog,
+        args=(core, watchdog_stop),
+        daemon=True,
+    )
+    watchdog_thread.start()
+
     try:
         proc = subprocess.Popen([str(wtrti_exe)], cwd=str(root))
         proc.wait()
@@ -124,6 +212,8 @@ def main() -> int:
         _show_error("WTRTI Proxy", f"Не вдалося запустити WTRTI.exe:\n{exc}")
         return 1
     finally:
+        watchdog_stop.set()
+        watchdog_thread.join(timeout=1.0)
         if not reuse_existing and server is not None and core is not None:
             server.shutdown()
             core.close()
